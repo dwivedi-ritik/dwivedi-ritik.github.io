@@ -423,6 +423,48 @@ h3 {
     font-weight: 700;
 }
 
+/*
+  Experience cards follow the same comic pattern as the section titles
+  and buttons: the role is a tilted yellow label, the date is a small
+  tilted white label, and each card leans a tiny bit (every second card
+  leans the other way), like panels on a comic page.
+*/
+#experience .job {
+    transform: rotate(-0.6deg);
+    margin-bottom: 28px;
+}
+
+#experience .job:nth-child(odd) {
+    transform: rotate(0.6deg);
+}
+
+#experience .job h3 {
+    font-family: 'Bangers', Impact, 'Arial Narrow', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    letter-spacing: 1.5px;
+    background: var(--yellow);
+    border: var(--stroke);
+    box-shadow: 3px 3px 0 var(--ink);
+    padding: 0 12px;
+    transform: rotate(-1.5deg);
+}
+
+#experience .date {
+    font-size: 14px;
+    background: white;
+    border: 2px solid var(--ink);
+    box-shadow: 2px 2px 0 var(--ink);
+    padding: 0 10px;
+    transform: rotate(1.5deg);
+}
+
+#experience .job-top {
+    align-items: center;
+    gap: 14px 12px;
+    margin-bottom: 8px;
+}
+
 /* Bullet points inside an experience card */
 .job ul {
     margin-top: 8px;

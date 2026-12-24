@@ -20,8 +20,9 @@
     --paper: #fffdf5;
     --ink: #111111;
     --yellow: #ffd23f;
-    --pink: #ff8fab;
-    --blue: #8ecae6;
+    --pink: #ff5d8f;
+    --blue: #4cc9f0;
+    --red: #e63946;
 
     --stroke: 3px solid var(--ink);
     --shadow: 5px 5px 0 var(--ink);
@@ -176,21 +177,80 @@ nav a:hover {
 
 /* ---------- Hero ---------- */
 
+/*
+  The hero is one pop art comic panel: bright yellow, red print dots
+  that fade in from the right, a thick stroke and a hard shadow.
+*/
 .hero {
-    margin-top: 60px;
+    position: relative;
+    margin-top: 40px;
+    padding: 40px;
+    background: var(--yellow);
+    border: var(--stroke);
+    border-radius: 18px;
+    box-shadow: 8px 8px 0 var(--ink);
+    /* keeps the dots inside the rounded corners */
+    overflow: hidden;
 }
 
-.badge {
-    /* "fit-content" keeps the badge small but on its own line, above the bubble */
-    width: fit-content;
-    font-size: 14px;
-    font-weight: 700;
-    text-transform: uppercase;
+/* The red dots. The mask makes them fade out towards the left, so the text stays easy to read. */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(var(--red) 3px, transparent 3.5px);
+    background-size: 13px 13px;
+    -webkit-mask-image: linear-gradient(100deg, transparent 45%, black 95%);
+    mask-image: linear-gradient(100deg, transparent 45%, black 95%);
+}
+
+/* Everything in the hero sits above the dots */
+.hero > * {
+    position: relative;
+}
+
+/* Comic burst in the top right corner */
+.hero .burst {
+    position: absolute;
+    top: 14px;
+    right: 24px;
+    width: 230px;
+    transform: rotate(6deg);
+}
+
+.burst polygon {
+    stroke: var(--ink);
+    stroke-width: 4;
+    stroke-linejoin: round;
+}
+
+.burst-back {
+    fill: var(--pink);
+}
+
+.burst-front {
+    fill: var(--blue);
+}
+
+.burst text {
+    font-family: 'Bangers', Impact, sans-serif;
+    font-size: 26px;
+    letter-spacing: 1px;
+    text-anchor: middle;
+    fill: var(--ink);
+}
+
+.burst .burst-big {
+    font-size: 38px;
+}
+
+/* On the yellow panel a yellow highlight would be invisible, so use white */
+.hero mark {
+    background: white;
+}
+
+.hero .button-main {
     background: var(--pink);
-    border: var(--stroke);
-    border-radius: 50px;
-    padding: 2px 14px;
-    transform: rotate(-2deg);
 }
 
 /* Speech bubble */
@@ -225,7 +285,7 @@ h1 {
 }
 
 .intro {
-    max-width: 620px;
+    max-width: 560px;
     font-size: 19px;
 }
 
@@ -443,6 +503,26 @@ footer {
 
     .numbers {
         grid-template-columns: 1fr 1fr;
+    }
+
+    .hero {
+        padding: 24px 20px;
+    }
+
+    /* narrow screen: keep the dots to the right edge so they stay off the text */
+    .hero::before {
+        -webkit-mask-image: linear-gradient(100deg, transparent 78%, black 100%);
+        mask-image: linear-gradient(100deg, transparent 78%, black 100%);
+    }
+
+    /* no room in the corner on a phone, so the burst sits above the bubble */
+    .hero .burst {
+        position: relative;
+        top: 0;
+        right: 0;
+        display: block;
+        width: 150px;
+        margin: -10px 0 -6px auto;
     }
 
     section {

@@ -8,10 +8,13 @@
 
   Fonts: two small files that live in the fonts folder, so nothing is
   downloaded from another website.
-    - Bangers        (17 KB) for the big comic headings
-    - Space Grotesk  (22 KB) for everything else. Its round, slightly
+    - Bangers        (10 KB) for the big comic headings
+    - Space Grotesk  (13 KB) for everything else. Its round, slightly
       quirky letters sit well next to Bangers; a plain system font did not.
   Both are under the SIL Open Font License (see the OFL files).
+  To keep them small, both files hold only English letters, digits and
+  common punctuation. Any other character (for example an accented
+  letter) still shows, in the device's own font.
 
   Change the colors below to re-theme the whole page.
 */

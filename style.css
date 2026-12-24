@@ -462,6 +462,30 @@ footer {
 /* ---------- Phones ---------- */
 
 @media (max-width: 700px) {
+
+    /* Menu: a tidy grid of six equal boxes, three per row, under the logo */
+    nav {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        width: 100%;
+    }
+
+    nav a {
+        font-size: 14px;
+        text-align: center;
+        background: white;
+        border: 2px solid var(--ink);
+        border-radius: 8px;
+        box-shadow: 2px 2px 0 var(--ink);
+        padding: 4px 0;
+    }
+
+    nav a:hover {
+        background: var(--yellow);
+        border-bottom-color: var(--ink);
+    }
+
     .grid {
         grid-template-columns: 1fr;
     }
@@ -518,6 +542,13 @@ footer {
 
     section {
         margin-top: 60px;
+    }
+}
+
+/* Large phones and small tablets: all six menu boxes fit on one row */
+@media (min-width: 620px) and (max-width: 700px) {
+    nav {
+        grid-template-columns: repeat(6, 1fr);
     }
 }
 

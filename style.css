@@ -470,14 +470,42 @@ footer {
         grid-template-columns: 1fr 1fr;
     }
 
-    /* no room in the corner on a phone, so the burst sits above the bubble */
+    /*
+      Phone: the speech bubble and the burst sit side by side on one row.
+      "flex-wrap" lets the intro text and the buttons drop to their own
+      rows below, because each of them is given the full width.
+    */
+    .hero {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0 12px;
+        margin-top: 40px;
+    }
+
+    .bubble {
+        order: 1;
+        /* leave room for the burst (112px) and the gap (12px); the name wraps if it has to */
+        max-width: calc(100% - 124px);
+        padding: 12px 18px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
     .hero .burst {
-        position: relative;
-        top: 0;
-        right: 0;
-        display: block;
-        width: 150px;
-        margin: -30px 0 -6px auto;
+        order: 2;
+        position: static;
+        width: 112px;
+        /* the burst must not shrink when the row is tight */
+        flex-shrink: 0;
+    }
+
+    .intro,
+    .actions {
+        order: 3;
+        width: 100%;
     }
 
     section {

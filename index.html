@@ -14,10 +14,8 @@
     <meta property="og:url" content="https://dwivedi-ritik.github.io/">
 
     <link rel="icon" type="image/svg+xml" href="./tech-svg/radar.svg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Space+Grotesk:wght@400;500;700&display=swap"
-        rel="stylesheet">
+    <!-- Load the one heading font early. The body text uses fonts already on the device. -->
+    <link rel="preload" href="./fonts/bangers.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="./style.css">
 </head>
 
@@ -71,16 +69,16 @@
                 <p>years of experience</p>
             </div>
             <div class="card number">
-                <p class="number-big">20+</p>
-                <p>client projects delivered</p>
+                <p class="number-big">50+</p>
+                <p>public GitHub repositories</p>
             </div>
             <div class="card number">
-                <p class="number-big">150+</p>
-                <p>AI coding agents run in parallel</p>
+                <p class="number-big">75+</p>
+                <p>GitHub stars</p>
             </div>
             <div class="card number">
-                <p class="number-big">60%</p>
-                <p>faster API responses</p>
+                <p class="number-big">500+</p>
+                <p>coding problems solved</p>
             </div>
         </section>
 
@@ -106,6 +104,21 @@
                     <!-- GOOKIE LINK: add the Chrome Web Store link here, like the other cards:
                     <a class="link" target="_blank" rel="noopener" href="...">View on Chrome Web Store &rarr;</a>
                     -->
+                </article>
+
+                <article class="card">
+                    <h3>Grammy AI</h3>
+                    <p>
+                        A small macOS menu bar app that fixes your grammar. Press a shortcut anywhere,
+                        type or paste a sentence, and the corrected version appears with a copy button.
+                    </p>
+                    <ul class="tags">
+                        <li>Swift</li>
+                        <li>macOS</li>
+                        <li>LLM API</li>
+                    </ul>
+                    <a class="link" target="_blank" rel="noopener"
+                        href="https://github.com/dwivedi-ritik/grammy-ai">View code &rarr;</a>
                 </article>
 
                 <article class="card">
@@ -181,6 +194,20 @@
                     </ul>
                     <a class="link" target="_blank" rel="noopener"
                         href="https://github.com/dwivedi-ritik/t-stream">View code &rarr;</a>
+                </article>
+
+                <article class="card">
+                    <h3>gitfetch</h3>
+                    <p>
+                        Shows any GitHub profile in the terminal, in the style of neofetch,
+                        with the profile picture drawn as ASCII art.
+                    </p>
+                    <ul class="tags">
+                        <li>Shell</li>
+                        <li>GitHub API</li>
+                    </ul>
+                    <a class="link" target="_blank" rel="noopener"
+                        href="https://github.com/dwivedi-ritik/gitfetch">View code &rarr;</a>
                 </article>
 
             </div>

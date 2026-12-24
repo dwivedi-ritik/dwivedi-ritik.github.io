@@ -6,6 +6,10 @@
     2. a hard shadow with no blur          (--shadow)
     3. a comic font for the headings       (Bangers)
 
+  Fonts: the body text uses the font already on the visitor's device, so
+  there is nothing to download. Only the comic heading font is a file
+  (fonts/bangers.woff2, about 17 KB, SIL Open Font License).
+
   Change the colors below to re-theme the whole page.
 */
 
@@ -21,6 +25,14 @@
     --radius: 10px;
 }
 
+/* The heading font. "swap" shows text at once in a fallback font,
+   then switches when the file has loaded, so text is never invisible. */
+@font-face {
+    font-family: 'Bangers';
+    src: url('./fonts/bangers.woff2') format('woff2');
+    font-display: swap;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -32,14 +44,47 @@ html {
 }
 
 body {
-    font-family: 'Space Grotesk', sans-serif;
+    /* system fonts: already installed, so they render instantly */
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     font-size: 17px;
     line-height: 1.6;
     color: var(--ink);
     background-color: var(--paper);
-    /* faint dots, like printed comic paper */
-    background-image: radial-gradient(rgba(0, 0, 0, 0.08) 1px, transparent 1px);
-    background-size: 18px 18px;
+}
+
+/*
+  Background depth, made of two layers that stay fixed while the page
+  scrolls over them. Because the cards move and the background does not,
+  the page feels like it has a front and a back.
+*/
+
+/* Layer 1 (far back): three soft color clouds */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background:
+        radial-gradient(circle at 8% 10%, rgba(255, 210, 63, 0.40), transparent 34%),
+        radial-gradient(circle at 95% 35%, rgba(255, 143, 171, 0.30), transparent 32%),
+        radial-gradient(circle at 25% 95%, rgba(142, 202, 230, 0.35), transparent 36%);
+}
+
+/* Layer 2: comic "halftone" dots, strong in two corners and fading out */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image: radial-gradient(rgba(0, 0, 0, 0.16) 2px, transparent 2.5px);
+    background-size: 16px 16px;
+    /* the mask decides where the dots are visible */
+    -webkit-mask-image:
+        radial-gradient(circle at 100% 0%, black, transparent 45%),
+        radial-gradient(circle at 0% 100%, black, transparent 40%);
+    mask-image:
+        radial-gradient(circle at 100% 0%, black, transparent 45%),
+        radial-gradient(circle at 0% 100%, black, transparent 40%);
 }
 
 a {
@@ -56,7 +101,8 @@ h1,
 h2,
 .logo,
 .number-big {
-    font-family: 'Bangers', cursive;
+    /* Impact is the fallback while Bangers loads */
+    font-family: 'Bangers', Impact, 'Arial Narrow', sans-serif;
     font-weight: 400;
     letter-spacing: 1.5px;
 }

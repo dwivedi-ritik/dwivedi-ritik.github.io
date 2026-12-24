@@ -176,6 +176,12 @@ nav a:hover {
     border-bottom-color: var(--ink);
 }
 
+/* The hamburger button and its checkbox are hidden on big screens */
+.menu-toggle,
+.menu-button {
+    display: none;
+}
+
 
 /* ---------- Hero ---------- */
 
@@ -466,8 +472,52 @@ footer {
 
 @media (max-width: 700px) {
 
-    /* Menu: a tidy grid of six equal boxes, three per row, under the logo */
+    /* Hamburger button: three bars in a comic box, on the right of the logo */
+    .menu-button {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        width: 46px;
+        height: 40px;
+        padding: 0 9px;
+        background: white;
+        border: var(--stroke);
+        border-radius: var(--radius);
+        box-shadow: 3px 3px 0 var(--ink);
+        cursor: pointer;
+    }
+
+    .menu-button span {
+        height: 3px;
+        background: var(--ink);
+        border-radius: 2px;
+    }
+
+    /* The checkbox stays invisible but can still be reached with the keyboard */
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        opacity: 0;
+    }
+
+    .menu-toggle:focus-visible + .menu-button {
+        outline: 3px solid var(--ink);
+        outline-offset: 3px;
+    }
+
+    /* Menu is closed by default... */
     nav {
+        display: none;
+    }
+
+    /* ...and open while the checkbox is ticked. The button turns yellow too. */
+    .menu-toggle:checked + .menu-button {
+        background: var(--yellow);
+    }
+
+    /* Open menu: a tidy grid of six equal boxes, three per row, under the logo */
+    .menu-toggle:checked ~ nav {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 8px;
@@ -550,7 +600,7 @@ footer {
 
 /* Large phones and small tablets: all six menu boxes fit on one row */
 @media (min-width: 620px) and (max-width: 700px) {
-    nav {
+    .menu-toggle:checked ~ nav {
         grid-template-columns: repeat(6, 1fr);
     }
 }

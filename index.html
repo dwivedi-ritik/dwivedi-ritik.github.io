@@ -30,6 +30,17 @@
     <!-- ========== TOP BAR ========== -->
     <header class="topbar">
         <a class="logo" href="#top">RD</a>
+
+        <!-- Hamburger menu, shown on small screens only.
+             The hidden checkbox remembers "open" or "closed"; tapping the
+             three bars ticks it, and the CSS shows the menu while it is ticked. -->
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open menu">
+        <label for="menu-toggle" class="menu-button" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
         <nav>
             <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
@@ -442,6 +453,16 @@
     <footer>
         <p>&copy; 2026 Ritik Dwivedi. All rights reserved.</p>
     </footer>
+
+    <!-- Close the phone menu after a menu link is tapped -->
+    <script>
+        var menuToggle = document.getElementById('menu-toggle');
+        document.querySelectorAll('nav a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                menuToggle.checked = false;
+            });
+        });
+    </script>
 
 </body>
 

@@ -1,0 +1,10 @@
+<!-- Site icon: the yellow "RD" badge from the top bar, with the same black stroke and hard shadow. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <!-- hard shadow -->
+    <rect x="9" y="9" width="50" height="50" rx="11" fill="#111111" />
+    <!-- yellow badge -->
+    <rect x="4" y="4" width="50" height="50" rx="11" fill="#ffd23f" stroke="#111111" stroke-width="5" />
+    <!-- letters, leaning a little like the comic headings -->
+    <text x="29" y="40" text-anchor="middle" font-family="Impact, 'Arial Black', 'Helvetica Neue', Arial, sans-serif"
+        font-weight="900" font-size="27" fill="#111111" transform="skewX(-8) translate(5 0)">RD</text>
+</svg>

@@ -3,341 +3,466 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="ritik" description="ritik dwivedi personal website">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="Ritik Dwivedi Portfolio" content="Ritik Dwivedi personal Portfolio and website">
-    <title> Ritik Dwivedi</title>
+    <title>Ritik Dwivedi | Senior Software Engineer | Immediate Joiner</title>
+    <meta name="description"
+        content="Ritik Dwivedi is a Senior Software Engineer with 3.5+ years of experience building backend systems and AI powered SaaS products in Python, Java, Go and TypeScript. Immediate joiner, open to new roles.">
+    <meta property="og:title" content="Ritik Dwivedi | Senior Software Engineer | Immediate Joiner">
+    <meta property="og:description"
+        content="Senior Software Engineer building backend systems and AI powered SaaS products. Python, Java, Go, TypeScript. Immediate joiner, open to new roles.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dwivedi-ritik.github.io/">
+
+    <!-- Site icon: SVG for modern browsers, PNG for older ones and for phone home screens -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="icon" type="image/png" href="./favicon.png">
+    <link rel="apple-touch-icon" href="./favicon.png">
+    <!-- The stylesheet comes first because the page cannot be drawn without it -->
     <link rel="stylesheet" href="./style.css">
-    <link rel="icon" type="image/png" href="./tech-svg/radar.svg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@500&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Space+Mono:wght@700&display=swap"
-        rel="stylesheet">
+
+    <!-- Load the two small font files early. Both live in this site, nothing comes from Google. -->
+    <link rel="preload" href="./fonts/bangers.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 
 <body>
-    <div class="upperline"></div>
-    <nav>
-        <div class="icon-div">
-            <div class="icon">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512">
-                    <path
-                        d="M228.7 309.7C282 288.6 320 236.8 320 176c0-79.41-64.59-144-144-144H32c-17.67 0-32 14.33-32 32v384c0 17.67 14.33 32 32 32s32-14.33 32-32v-128h93.43l104.5 146.6c6.25 8.75 16.09 13.42 26.09 13.42c6.422 0 12.91-1.922 18.55-5.938c14.39-10.27 17.73-30.25 7.484-44.64L228.7 309.7zM64 96.01h112c44.11 0 80 35.89 80 80s-35.89 79.1-80 79.1H64V96.01z" />
-                </svg>
+
+    <!-- ========== TOP BAR ========== -->
+    <header class="topbar">
+        <a class="logo" href="#top">RD</a>
+
+        <!-- Hamburger menu, shown on small screens only.
+             The hidden checkbox remembers "open" or "closed"; tapping the
+             three bars ticks it, and the CSS shows the menu while it is ticked. -->
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open menu">
+        <label for="menu-toggle" class="menu-button" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#articles">Articles</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="top">
+
+        <!-- ========== HERO ========== -->
+        <section class="hero">
+            <!-- Comic burst. Two spiky shapes: a pink one behind, a blue one in front. -->
+            <svg class="burst" viewBox="0 0 200 200" role="img" aria-label="Open to work">
+                <polygon class="burst-back"
+                    points="195,121 156,127 167,153 136,145 142,185 115,164 100,182 87,159 58,188 62,149 31,155 48,125 10,121 34,100 5,79 46,74 33,47 61,52 58,15 87,44 100,18 114,36 142,12 137,53 169,45 156,73 190,79 158,100" />
+                <polygon class="burst-front"
+                    points="186,100 155,112 168,133 141,132 152,166 126,154 116,170 100,154 80,186 76,150 51,161 59,132 26,136 42,113 14,100 47,88 32,67 56,65 48,34 77,53 84,30 100,40 120,14 123,51 149,39 144,65 174,64 151,88" />
+                <text x="100" y="94" transform="rotate(-8 100 100)">OPEN TO</text>
+                <text x="100" y="126" transform="rotate(-8 100 100)" class="burst-big">WORK!</text>
+            </svg>
+
+            <!-- The speech bubble is the "comic" touch of the page -->
+            <div class="bubble">
+                <h1>Hi! I'm Ritik Dwivedi.</h1>
             </div>
-        </div>
-        <div class="navs">
-            <a href="">Home</a>
-            <a href="#article">Articles</a>
-            <a href="#project">Projects</a>
-            <a href="#about">About</a>
-        </div>
-    </nav>
-    <div class="heading">
-        <h2><span class="header">Ritik Dwivedi </span></h2>
-        <p class="subheading">I'm a <span class="highlight">Tech enthusiast</span> guy and <span class="highlight">Full
-                Stack Developer</span> who love
-            to do Web Development and some
-            leetcodes.
-            <br />
-        </p>
-        <a class="download-resume" target="_blank"
-            href="https://docs.google.com/document/d/1V5U7JhxmWQQDCFbxrkeSUyFlzLGZtN0H1FvMjWQE1wg/edit?usp=sharing">
-            Download Resume
-        </a>
 
-    </div>
-    <div class="article-section" id="article">
-        <h2>Articles</h2>
-        <div class="heading-styler"></div>
-        <div class="articles">
-            <div class="article-top">
-                <p class="article-title">Github workflow with SSH</p>
-                <p class="article-desc">As you already know that Github has removed the password authentication support
-                    on August 13 2021. They have forced their user to use Personal Access Token instead of password..
-                </p>
-                <a class="read-more demo"
-                    href="https://dev.to/ritik_20/setting-up-your-github-workflow-with-ssh-hf8">Read
-                    more</a>
+            <p class="intro">
+                I'm a <mark>Senior Software Engineer</mark> with <mark>3.5+ years</mark> of experience.
+                I build scalable backend systems and production ready AI powered SaaS products,
+                mostly in Python, Java, Go and TypeScript.
+                I'm an <mark>immediate joiner</mark>, ready to start right away.
+            </p>
+
+            <div class="actions">
+                <!-- RESUME LINK: this is place 1 of 2. Change both when the resume moves. -->
+                <a class="button" target="_blank" rel="noopener"
+                    href="https://drive.google.com/file/d/1mQ-5w_Bki7DIZ25qMbaxH0-OwbE6tBdI/view?usp=sharing">
+                    Resume
+                </a>
+                <a class="button" href="mailto:dwi.ritik20@gmail.com">Email me</a>
+                <a class="button" target="_blank" rel="noopener" href="https://github.com/dwivedi-ritik">GitHub</a>
             </div>
-            <div class="article">
-                <p class="article-title">Push your code on Github like Pro</p>
-                <p class="article-desc">I never liked to typing 4 commands each time for pushing your code to github.
+        </section>
 
-                    So i have created a alias for that and with also random commits namepaste the below code to your
-                    default shellrc file...
-                </p>
-                <a class="read-more demo" href="https://dev.to/ritik_20/push-your-code-on-github-like-pro-1g6a">Read
-                    more</a>
+        <!-- ========== NUMBERS ========== -->
+        <section class="numbers">
+            <div class="card number">
+                <p class="number-big">3.5+</p>
+                <p>years of experience</p>
             </div>
-        </div>
+            <div class="card number">
+                <p class="number-big">50+</p>
+                <p>public GitHub repositories</p>
+            </div>
+            <div class="card number">
+                <p class="number-big">75+</p>
+                <p>GitHub stars</p>
+            </div>
+            <div class="card number">
+                <p class="number-big">500+</p>
+                <p>coding problems solved</p>
+            </div>
+        </section>
 
-    </div>
+        <!-- ========== EXPERIENCE ========== -->
+        <section id="experience">
+            <h2>Experience</h2>
 
-    <div class="experiences">
-        <h2>Experience</h2>
-        <div class="heading-styler"></div>
-        <div class="experience-timeline">
-
-            <div class="experience-box">
-                <div class="experience-card">
-                    <div class="experience-header">
-                        <div class="job-info">
-                            <p class="job-title">Developer Intern</p>
-                            <p class="company-name">Belzabar Software</p>
-                        </div>
-                        <p class="experience-date">Jan 23 - Jul 23 </p>
-                    </div>
-                    <div class="experience-desc">
-                    </div>
+            <article class="card job">
+                <div class="job-top">
+                    <h3>Senior Computer Scientist</h3>
+                    <p class="date">Jul 2026 &ndash; Present</p>
                 </div>
-                <div class="experience-card">
-                    <div class="experience-header">
-                        <div class="job-info">
-                            <p class="job-title">Computer Scientist</p>
-                            <p class="company-name">Belzabar Software</p>
-                        </div>
-                        <p class="experience-date">Jul 23 </p>
-                    </div>
-                    <div class="experience-desc">
+                <p class="company">Belzabar Softwares Pvt Ltd, New Delhi</p>
+                <ul>
+                    <li>
+                        <strong>Multi-agent delivery platform:</strong> built a tmux based system on a Linux server
+                        that runs 150+ AI coding agents (Claude Code, Codex) in parallel. Client requirement files
+                        and call transcripts are turned into clear task instructions for each agent.
+                        Used it to deliver 20+ client projects across voice assistants and email automations.
+                    </li>
+                    <li>
+                        <strong>LLM orchestration library:</strong> built an internal Python and Django library
+                        that puts Gemini, Groq and other LLM providers behind one interface, with plain text and
+                        structured JSON APIs and automatic fallback when a provider fails.
+                    </li>
+                    <li>
+                        <strong>Expertly Reply:</strong> developed an event driven email automation platform that
+                        connects Gmail, Microsoft EWS and IMAP mailboxes, listens for new mail in real time and
+                        uses LLM classification to draft, send, file or reply. It automates up to 90% of
+                        email driven tasks for operations teams.
+                    </li>
+                    <li>
+                        <strong>Multi-tenant client portal:</strong> designed the database schema that gives each
+                        business its own separate data and portal, and built the portal frontend in React.
+                    </li>
+                </ul>
+            </article>
 
-                    </div>
+            <article class="card job">
+                <div class="job-top">
+                    <h3>Computer Scientist</h3>
+                    <p class="date">Jul 2023 &ndash; Jul 2026</p>
                 </div>
+                <p class="company">Belzabar Softwares Pvt Ltd, New Delhi</p>
+                <ul>
+                    <li>
+                        <strong>School enrollment platform:</strong> designed and built REST and reporting APIs
+                        in Java (Spring Boot, Spring Data JPA), with hand written SQL behind the business reports.
+                    </li>
+                    <li>
+                        Improved API performance by about 60% with PostgreSQL materialized views and query
+                        optimization, taking average request time from 600 ms to under 250 ms.
+                    </li>
+                    <li>
+                        Wrote PL/pgSQL stored procedures and triggers for audit logging and data consistency, and
+                        automated real time student score processing with a Python and SQLAlchemy background job.
+                    </li>
+                    <li>
+                        Designed a secure Python code execution server in Go, with Redis as the message broker
+                        for asynchronous task execution.
+                    </li>
+                </ul>
+            </article>
 
-            </div>
-            <div class="verticle-line">
-                <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" fill="#fff"
-                    data-view-component="true" class="line-dot-1">
-                    <path d="M8 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"></path>
-                </svg>
-                <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" fill="#fff"
-                    data-view-component="true" class="line-dot-2">
-                    <path d="M8 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"></path>
-                </svg>
-            </div>
-        </div>
-
-    </div>
-
-    <div class="projects" id="project">
-        <h2>Projects</h2>
-        <div class="heading-styler"></div>
-
-        <div class="proj">
-            <div class="proj-content">
-                <h4 class="proj-heading">Hostel Gatepass Portal</h4>
-                <p class="proj-desc">
-                    A Web application made using Next JS for managing Gatepass and maintenances. Capable of
-                    sending push notification and email on each updates. Students even track their progress by token id
-                </p>
-                <div class="link-tech">
-                    <a href="https://github.com/dwivedi-ritik/pass-portal" class="demo">Live Demo</a>
-                    <div class="tech-stack">
-                        <img src="./tech-svg/nextdotjs.svg" width="18px">
-                        <img src="./tech-svg/mongodb.svg" width="18px">
-                        <img src="./tech-svg/javascript.svg" width="18px">
-                    </div>
+            <article class="card job">
+                <div class="job-top">
+                    <h3>Intern</h3>
+                    <p class="date">Jan 2023 &ndash; Jul 2023</p>
                 </div>
-            </div>
-        </div>
+                <p class="company">Belzabar Softwares Pvt Ltd, New Delhi</p>
+                <ul>
+                    <li>Developed an OCR pipeline with Azure OCR that turns handwritten forms into digital records.</li>
+                    <li>Built a clean up step that fixes common reading errors and improved text detection accuracy.</li>
+                </ul>
+            </article>
+        </section>
 
-        <div class="proj">
-            <div class="proj-content">
-                <h4 class="proj-heading">Attedance using Facial Recognition</h4>
-                <p class="proj-desc">
-                    A Web App written in Flask for Facial Recognition. This app only runs on the localhost server. It
-                    has user management and gives the attendance list after each attendance
-                </p>
-                <div class="link-tech">
-                    <a href="https://github.com/dwivedi-ritik/fr-webapp" class="demo">Live Demo</a>
-                    <div class="tech-stack">
-                        <img src="./tech-svg/flask.svg" width="18px">
-                        <img src="./tech-svg/sqlite.svg" width="18px">
-                        <img src="./tech-svg/python.svg" width="18px">
-                    </div>
-                </div>
-            </div>
-        </div>
+        <!-- ========== PROJECTS ========== -->
+        <section id="projects">
+            <h2>Projects</h2>
 
-        <div class="proj">
-            <div class="proj-content">
-                <h4 class="proj-heading">Free Movie Downloader</h4>
-                <p class="proj-desc">
-                    A Front end web app that let you download free hollywood movies in high quality.
-                    This app usage YTS-MX API. Images and torrents are served as stream to front end
-                    application
-                </p>
-                <div class="link-tech">
-                    <a href="https://github.com/dwivedi-ritik/yts" class="demo">Live Demo</a>
-                    <div class="tech-stack">
-                        <img src="./tech-svg/nextdotjs.svg" width="18px">
-                        <img src="./tech-svg/tailwindcss.svg" width="18px">
-                    </div>
-                </div>
-            </div>
-        </div>
+            <div class="grid">
 
-        <div class="proj">
-            <div class="proj-content">
-                <h4 class="proj-heading">Covid Vaccination Tracker</h4>
-                <p class="proj-desc">
-                    A Vue app that can search for the Vaccination data across the India.
-                </p>
-                <div class="link-tech">
-                    <a href="https://cowin-help.netlify.app" class="demo">Live Demo</a>
-                    <div class="tech-stack">
-                        <img src="./tech-svg/vuedotjs.svg" width="18px">
-                        <img src="./tech-svg/javascript.svg" width="18px">
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="proj">
-            <div class="proj-content">
-                <h4 class="proj-heading">File Host</h4>
-                <p class="proj-desc">
-                    A Lightweight Web Server built with Golang for file sharing and hosting.
-                </p>
-                <div class="link-tech">
-                    <a href="https://github.com/dwivedi-ritik/file-hoster" class="demo">Live Demo</a>
-                    <div class="tech-stack">
-                        <img src="./tech-svg/go.svg" width="18px">
-                        <img src="./tech-svg/sqlite.svg" width="18px">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="skill-section">
-        <h2>Skills</h2>
-        <div class="heading-styler"></div>
-
-        <div class="skills">
-            <div class="skill">
-                <img src="./tech-svg/python.svg" class="skill-img" alt="python" width="24px">
-                <div class="skill-info">
-                    <p class="skill-title">Python</p>
-                    <p class="skill-desc">Primary language. Mainly used for Web Dev and Scripting.
+                <article class="card">
+                    <h3>Gookie</h3>
+                    <p>
+                        An AI powered Chrome extension for job seekers. It writes personalized cold emails
+                        on LinkedIn, finds recruiter contacts and fills in job applications for you.
                     </p>
+                    <ul class="tags">
+                        <li>React</li>
+                        <li>Google Gemini</li>
+                        <li>WXT</li>
+                        <li>FastAPI</li>
+                        <li>PostgreSQL</li>
+                    </ul>
+                    <!-- GOOKIE LINK: add the Chrome Web Store link here, like the other cards:
+                    <a class="link" target="_blank" rel="noopener" href="...">View on Chrome Web Store &rarr;</a>
+                    -->
+                </article>
+
+                <article class="card">
+                    <h3>Grammy AI</h3>
+                    <p>
+                        A small macOS menu bar app that fixes your grammar. Press a shortcut anywhere,
+                        type or paste a sentence, and the corrected version appears with a copy button.
+                    </p>
+                    <ul class="tags">
+                        <li>Swift</li>
+                        <li>macOS</li>
+                        <li>LLM API</li>
+                    </ul>
+                    <a class="link" target="_blank" rel="noopener"
+                        href="https://github.com/dwivedi-ritik/grammy-ai">View code &rarr;</a>
+                </article>
+
+                <article class="card">
+                    <h3>Stats Lite</h3>
+                    <p>
+                        A tiny system monitor with a clean web page. Shows live CPU, memory, network, disk
+                        and Docker usage. One static binary, no database, updates every second.
+                    </p>
+                    <ul class="tags">
+                        <li>Go</li>
+                        <li>Server-Sent Events</li>
+                        <li>Docker</li>
+                    </ul>
+                    <a class="link" target="_blank" rel="noopener"
+                        href="https://github.com/dwivedi-ritik/resource-stats">View code &rarr;</a>
+                </article>
+
+                <article class="card">
+                    <h3>Kcfm</h3>
+                    <p>
+                        A command line tool that puts idle Claude Code sessions to sleep to free memory,
+                        and wakes them later with full history. Zero dependencies.
+                    </p>
+                    <ul class="tags">
+                        <li>Python</li>
+                        <li>CLI</li>
+                        <li>Process management</li>
+                    </ul>
+                    <a class="link" target="_blank" rel="noopener"
+                        href="https://github.com/dwivedi-ritik/kcfm">View code &rarr;</a>
+                </article>
+
+                <article class="card">
+                    <h3>Menv</h3>
+                    <p>
+                        Encrypts your environment file into a single file that is safe to push to a repository,
+                        so you can restore your configuration on any machine.
+                    </p>
+                    <ul class="tags">
+                        <li>Go</li>
+                        <li>CLI</li>
+                        <li>Encryption</li>
+                    </ul>
+                    <a class="link" target="_blank" rel="noopener"
+                        href="https://github.com/dwivedi-ritik/MENV">View code &rarr;</a>
+                </article>
+
+                <article class="card">
+                    <h3>Gatepass Portal</h3>
+                    <p>
+                        A gate pass and maintenance portal for hostel students, with a QR based ticket
+                        system for approvals and one admin screen to manage everything.
+                    </p>
+                    <ul class="tags">
+                        <li>Next.js</li>
+                        <li>MongoDB</li>
+                        <li>JavaScript</li>
+                        <li>Vercel</li>
+                    </ul>
+                    <a class="link" target="_blank" rel="noopener"
+                        href="https://github.com/dwivedi-ritik/Gatepass-Portal">View code &rarr;</a>
+                </article>
+
+                <article class="card">
+                    <h3>T-Stream</h3>
+                    <p>
+                        A command line tool to search, stream and download torrents straight from the terminal.
+                        My most starred project.
+                    </p>
+                    <ul class="tags">
+                        <li>Python</li>
+                        <li>CLI</li>
+                    </ul>
+                    <a class="link" target="_blank" rel="noopener"
+                        href="https://github.com/dwivedi-ritik/t-stream">View code &rarr;</a>
+                </article>
+
+                <article class="card">
+                    <h3>Gitfetch</h3>
+                    <p>
+                        Shows any GitHub profile in the terminal, in the style of neofetch,
+                        with the profile picture drawn as ASCII art.
+                    </p>
+                    <ul class="tags">
+                        <li>Shell</li>
+                        <li>GitHub API</li>
+                    </ul>
+                    <a class="link" target="_blank" rel="noopener"
+                        href="https://github.com/dwivedi-ritik/gitfetch">View code &rarr;</a>
+                </article>
+
+            </div>
+
+            <p class="more">
+                <a class="link" target="_blank" rel="noopener"
+                    href="https://github.com/dwivedi-ritik?tab=repositories">See all projects on GitHub &rarr;</a>
+            </p>
+        </section>
+
+        <!-- ========== SKILLS ========== -->
+        <section id="skills">
+            <h2>Skills</h2>
+
+            <div class="skill-group">
+                <h3>Languages</h3>
+                <ul class="tags tags-big">
+                    <li>Python</li>
+                    <li>Go</li>
+                    <li>Java</li>
+                    <li>TypeScript</li>
+                    <li>SQL</li>
+                </ul>
+            </div>
+
+            <div class="skill-group">
+                <h3>Backend and databases</h3>
+                <ul class="tags tags-big">
+                    <li>FastAPI</li>
+                    <li>Spring Boot</li>
+                    <li>Django</li>
+                    <li>Flask</li>
+                    <li>PostgreSQL</li>
+                    <li>MongoDB</li>
+                </ul>
+            </div>
+
+            <div class="skill-group">
+                <h3>Tools, AI tools and cloud</h3>
+                <ul class="tags tags-big">
+                    <li>Docker</li>
+                    <li>Git</li>
+                    <li>SSH</li>
+                    <li>Claude Code</li>
+                    <li>Codex</li>
+                    <li>OpenCode</li>
+                    <li>AWS</li>
+                    <li>GCP</li>
+                </ul>
+            </div>
+
+            <div class="skill-group">
+                <h3>Frontend</h3>
+                <ul class="tags tags-big">
+                    <li>Next.js</li>
+                    <li>React</li>
+                    <li>Tailwind CSS</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ========== EDUCATION ========== -->
+        <section id="education">
+            <h2>Education</h2>
+
+            <article class="card job">
+                <div class="job-top">
+                    <h3>Bachelor of Technology, Computer Science</h3>
+                    <p class="date">Aug 2019 &ndash; Jul 2023</p>
                 </div>
-            </div>
-            <div class="skill">
-                <img src="./tech-svg/go.svg" class="skill-img" alt="python" width="24px">
-                <div class="skill-info">
-                    <p class="skill-title">Golang</p>
-                    <p class="skill-desc">Learning this language till now really liked it.</p>
-                </div>
-            </div>
-            <div class="skill">
-                <img src="./tech-svg/javascript.svg" class="skill-img" alt="python" width="24px">
-                <div class="skill-info">
-                    <p class="skill-title">Javascript</p>
-                    <p class="skill-desc">Love to work in javascript. I use it as my secondary language.</p>
-                </div>
-            </div>
-            <div class="skill">
-                <img src="./tech-svg/gnubash.svg" alt="python" width="24px">
-                <div class="skill-info">
-                    <p class="skill-title">Bash</p>
-                    <p class="skill-desc">Love bash to automate my day to day tasks.</p>
-                </div>
-            </div>
-            <div class="skill">
-                <img src="./tech-svg/vuedotjs.svg" class="skill-img" alt="python" width="24px">
-                <div class="skill-info">
-                    <p class="skill-title">Vue js</p>
-                    <p class="skill-desc">Really love to work in this beautiful frontend framework.</p>
-                </div>
-            </div>
-            <div class="skill">
-                <img src="./tech-svg/tailwindcss.svg" class="skill-img" alt="python" width="24px">
-                <div class="skill-info">
-                    <p class="skill-title">Tailwind css</p>
-                    <p class="skill-desc">I have been using Tailwind in my multiple projects.</p>
-                </div>
-            </div>
-        </div>
+                <p class="company">Kashi Institute of Technology</p>
+            </article>
+        </section>
 
-    </div>
+        <!-- ========== ARTICLES ========== -->
+        <section id="articles">
+            <h2>Articles</h2>
 
-    <div class="acheivements">
-        <h2>Acheivements</h2>
-        <div class="heading-styler"></div>
-        <div class="acheivements-box">
+            <div class="grid">
+                <article class="card">
+                    <h3>We do not want to find truth, we only want to find our truth</h3>
+                    <p>An essay on confirmation bias: why we look for facts that agree with what we already believe.</p>
+                    <ul class="tags">
+                        <li>Philosophy</li>
+                    </ul>
+                    <a class="link" target="_blank" rel="noopener"
+                        href="https://upskillingape.substack.com/p/we-do-not-want-to-find-truth-we-only">Read on
+                        Substack &rarr;</a>
+                </article>
 
-            <div class="acheivements-card">
-                <p class="acheivements-card-header">40+</p>
-                <p class="skill-title">Github Repos</p>
-                <p class="acheivements-card-desc">40+ public Github repository and still
-                    contributing in those projects</p>
+                <article class="card">
+                    <h3>GitHub workflow with SSH</h3>
+                    <p>How to set up SSH keys so you can push to GitHub without a password or access token.</p>
+                    <ul class="tags">
+                        <li>Git</li>
+                        <li>SSH</li>
+                        <li>GitHub</li>
+                    </ul>
+                    <a class="link" target="_blank" rel="noopener"
+                        href="https://dev.to/ritik_20/setting-up-your-github-workflow-with-ssh-hf8">Read on dev.to
+                        &rarr;</a>
+                </article>
+
+                <article class="card">
+                    <h3>Push your code on GitHub like a pro</h3>
+                    <p>One shell alias that replaces the four commands you type every time you push.</p>
+                    <ul class="tags">
+                        <li>Git</li>
+                        <li>Shell</li>
+                        <li>Productivity</li>
+                    </ul>
+                    <a class="link" target="_blank" rel="noopener"
+                        href="https://dev.to/ritik_20/push-your-code-on-github-like-pro-1g6a">Read on dev.to
+                        &rarr;</a>
+                </article>
             </div>
-            <div class="acheivements-card">
-                <p class="acheivements-card-header">500+</p>
-                <p class="skill-title">LC Problems</p>
-                <p class="acheivements-card-desc">Solved over 500 and more problems on multiple coding platform.</p>
+        </section>
+
+        <!-- ========== CONTACT ========== -->
+        <section id="contact" class="contact">
+            <h2>Let's talk</h2>
+            <p class="intro">
+                I'm looking for my next role and can join immediately. If you think I could be a good fit for your team,
+                send me an email.
+            </p>
+
+            <div class="actions">
+                <a class="button" href="mailto:dwi.ritik20@gmail.com">dwi.ritik20@gmail.com</a>
+                <!-- RESUME LINK: this is place 2 of 2. Change both when the resume moves. -->
+                <a class="button" target="_blank" rel="noopener"
+                    href="https://drive.google.com/file/d/1mQ-5w_Bki7DIZ25qMbaxH0-OwbE6tBdI/view?usp=sharing">
+                    Resume
+                </a>
+                <a class="button" target="_blank" rel="noopener" href="https://github.com/dwivedi-ritik">GitHub</a>
+                <a class="button" target="_blank" rel="noopener"
+                    href="https://www.linkedin.com/in/dwivedi-ritik">LinkedIn</a>
+                <a class="button" target="_blank" rel="noopener" href="https://www.twitter.com/ahm_ritik">Twitter</a>
             </div>
-            <div class="acheivements-card">
-                <p class="acheivements-card-header">50+</p>
-                <p class="skill-title">Github Stars</p>
-                <p class="acheivements-card-desc">Got over 50+ github stars adding all of my repository stars.</p>
-            </div>
-        </div>
-    </div>
+        </section>
 
+    </main>
 
-
-    <footer id="about">
-        <div class="connect">
-            <div class="heading-styler"></div>
-            <h2>Connect with me</h2>
-
-            <div class="footer-content">
-                <a class="resume"
-                    href="Ritik Dwivedi Resume.pdf"
-                    target="_blank">resume</a>
-
-                <div class="other-links">
-                    <div class="con">
-                        <a href="https://www.github.com/dwivedi-ritik" target="_blank">
-                            <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024"
-                                height="3rem" width="3rem" xmlns="http://www.w3.org/2000/svg">
-                                <path
-                                    d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 48.9 132.3 0 102.2-59 188.1-200 212.9a127.5 127.5 0 0 1 38.1 91v112.5c.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z">
-                                </path>
-                            </svg>
-
-                        </a>
-                    </div>
-                    <div class="con">
-                        <a href="https://www.linkedin.com/in/ritik-dwivedi-7899581b2" target="_blank">
-                            <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024"
-                                height="3rem" width="3rem" xmlns="http://www.w3.org/2000/svg">
-                                <path
-                                    d="M880 112H144c-17.7 0-32 14.3-32 32v736c0 17.7 14.3 32 32 32h736c17.7 0 32-14.3 32-32V144c0-17.7-14.3-32-32-32zM349.3 793.7H230.6V411.9h118.7v381.8zm-59.3-434a68.8 68.8 0 1 1 68.8-68.8c-.1 38-30.9 68.8-68.8 68.8zm503.7 434H675.1V608c0-44.3-.8-101.2-61.7-101.2-61.7 0-71.2 48.2-71.2 98v188.9H423.7V411.9h113.8v52.2h1.6c15.8-30 54.5-61.7 112.3-61.7 120.2 0 142.3 79.1 142.3 181.9v209.4z">
-                                </path>
-                            </svg>
-                        </a>
-                    </div>
-                    <div class="con">
-                        <a href="https://www.twitter.com/ahm_ritik" target="_blank">
-                            <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024"
-                                height="3rem" width="3rem" xmlns="http://www.w3.org/2000/svg">
-                                <path
-                                    d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm215.3 337.7c.3 4.7.3 9.6.3 14.4 0 146.8-111.8 315.9-316.1 315.9-63 0-121.4-18.3-170.6-49.8 9 1 17.6 1.4 26.8 1.4 52 0 99.8-17.6 137.9-47.4-48.8-1-89.8-33-103.8-77 17.1 2.5 32.5 2.5 50.1-2a111 111 0 0 1-88.9-109v-1.4c14.7 8.3 32 13.4 50.1 14.1a111.13 111.13 0 0 1-49.5-92.4c0-20.7 5.4-39.6 15.1-56a315.28 315.28 0 0 0 229 116.1C492 353.1 548.4 292 616.2 292c32 0 60.8 13.4 81.1 35 25.1-4.7 49.1-14.1 70.5-26.7-8.3 25.7-25.7 47.4-48.8 61.1 22.4-2.4 44-8.6 64-17.3-15.1 22.2-34 41.9-55.7 57.6z">
-                                </path>
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <p class="footer-notes"> © 2022 Ritik Dwivedi. All rights reserved.</p>
+    <footer>
+        <p>&copy; 2026 Ritik Dwivedi. All rights reserved.</p>
     </footer>
-    <div class="upperline"></div>
+
+    <!-- Close the phone menu after a menu link is tapped -->
+    <script>
+        var menuToggle = document.getElementById('menu-toggle');
+        document.querySelectorAll('nav a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                menuToggle.checked = false;
+            });
+        });
+    </script>
 
 </body>
 

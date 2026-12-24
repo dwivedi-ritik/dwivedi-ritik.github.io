@@ -17,8 +17,9 @@
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <link rel="icon" type="image/png" href="./favicon.png">
     <link rel="apple-touch-icon" href="./favicon.png">
-    <!-- Load the one heading font early. The body text uses fonts already on the device. -->
+    <!-- Load the two small font files early. Both live in this site, nothing comes from Google. -->
     <link rel="preload" href="./fonts/bangers.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="./style.css">
 </head>
 
@@ -28,8 +29,8 @@
     <header class="topbar">
         <a class="logo" href="#top">RD</a>
         <nav>
-            <a href="#projects">Projects</a>
             <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
             <a href="#skills">Skills</a>
             <a href="#education">Education</a>
             <a href="#articles">Articles</a>
@@ -83,6 +84,80 @@
                 <p class="number-big">500+</p>
                 <p>coding problems solved</p>
             </div>
+        </section>
+
+        <!-- ========== EXPERIENCE ========== -->
+        <section id="experience">
+            <h2>Experience</h2>
+
+            <article class="card job">
+                <div class="job-top">
+                    <h3>Senior Computer Scientist</h3>
+                    <p class="date">Jul 2026 &ndash; Present</p>
+                </div>
+                <p class="company">Belzabar Softwares Pvt Ltd, New Delhi</p>
+                <ul>
+                    <li>
+                        <strong>Multi-agent delivery platform:</strong> built a tmux based system on a Linux server
+                        that runs 150+ AI coding agents (Claude Code, Codex) in parallel. Client requirement files
+                        and call transcripts are turned into clear task instructions for each agent.
+                        Used it to deliver 20+ client projects across voice assistants and email automations.
+                    </li>
+                    <li>
+                        <strong>LLM orchestration library:</strong> built an internal Python and Django library
+                        that puts Gemini, Groq and other LLM providers behind one interface, with plain text and
+                        structured JSON APIs and automatic fallback when a provider fails.
+                    </li>
+                    <li>
+                        <strong>Expertly Reply:</strong> developed an event driven email automation platform that
+                        connects Gmail, Microsoft EWS and IMAP mailboxes, listens for new mail in real time and
+                        uses LLM classification to draft, send, file or reply. It automates up to 90% of
+                        email driven tasks for operations teams.
+                    </li>
+                    <li>
+                        <strong>Multi-tenant client portal:</strong> designed the database schema that gives each
+                        business its own separate data and portal, and built the portal frontend in React.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="card job">
+                <div class="job-top">
+                    <h3>Computer Scientist</h3>
+                    <p class="date">Jul 2023 &ndash; Jul 2026</p>
+                </div>
+                <p class="company">Belzabar Softwares Pvt Ltd, New Delhi</p>
+                <ul>
+                    <li>
+                        <strong>School enrollment platform:</strong> designed and built REST and reporting APIs
+                        in Java (Spring Boot, Spring Data JPA), with hand written SQL behind the business reports.
+                    </li>
+                    <li>
+                        Improved API performance by about 60% with PostgreSQL materialized views and query
+                        optimization, taking average request time from 600 ms to under 250 ms.
+                    </li>
+                    <li>
+                        Wrote PL/pgSQL stored procedures and triggers for audit logging and data consistency, and
+                        automated real time student score processing with a Python and SQLAlchemy background job.
+                    </li>
+                    <li>
+                        Designed a secure Python code execution server in Go, with Redis as the message broker
+                        for asynchronous task execution.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="card job">
+                <div class="job-top">
+                    <h3>Intern</h3>
+                    <p class="date">Jan 2023 &ndash; Jul 2023</p>
+                </div>
+                <p class="company">Belzabar Softwares Pvt Ltd, New Delhi</p>
+                <ul>
+                    <li>Developed an OCR pipeline with Azure OCR that turns handwritten forms into digital records.</li>
+                    <li>Built a clean up step that fixes common reading errors and improved text detection accuracy.</li>
+                </ul>
+            </article>
         </section>
 
         <!-- ========== PROJECTS ========== -->
@@ -219,80 +294,6 @@
                 <a class="link" target="_blank" rel="noopener"
                     href="https://github.com/dwivedi-ritik?tab=repositories">See all projects on GitHub &rarr;</a>
             </p>
-        </section>
-
-        <!-- ========== EXPERIENCE ========== -->
-        <section id="experience">
-            <h2>Experience</h2>
-
-            <article class="card job">
-                <div class="job-top">
-                    <h3>Senior Computer Scientist</h3>
-                    <p class="date">Jul 2026 &ndash; Present</p>
-                </div>
-                <p class="company">Belzabar Softwares Pvt Ltd, New Delhi</p>
-                <ul>
-                    <li>
-                        <strong>Multi-agent delivery platform:</strong> built a tmux based system on a Linux server
-                        that runs 150+ AI coding agents (Claude Code, Codex) in parallel. Client requirement files
-                        and call transcripts are turned into clear task instructions for each agent.
-                        Used it to deliver 20+ client projects across voice assistants and email automations.
-                    </li>
-                    <li>
-                        <strong>LLM orchestration library:</strong> built an internal Python and Django library
-                        that puts Gemini, Groq and other LLM providers behind one interface, with plain text and
-                        structured JSON APIs and automatic fallback when a provider fails.
-                    </li>
-                    <li>
-                        <strong>Expertly Reply:</strong> developed an event driven email automation platform that
-                        connects Gmail, Microsoft EWS and IMAP mailboxes, listens for new mail in real time and
-                        uses LLM classification to draft, send, file or reply. It automates up to 90% of
-                        email driven tasks for operations teams.
-                    </li>
-                    <li>
-                        <strong>Multi-tenant client portal:</strong> designed the database schema that gives each
-                        business its own separate data and portal, and built the portal frontend in React.
-                    </li>
-                </ul>
-            </article>
-
-            <article class="card job">
-                <div class="job-top">
-                    <h3>Computer Scientist</h3>
-                    <p class="date">Jul 2023 &ndash; Jul 2026</p>
-                </div>
-                <p class="company">Belzabar Softwares Pvt Ltd, New Delhi</p>
-                <ul>
-                    <li>
-                        <strong>School enrollment platform:</strong> designed and built REST and reporting APIs
-                        in Java (Spring Boot, Spring Data JPA), with hand written SQL behind the business reports.
-                    </li>
-                    <li>
-                        Improved API performance by about 60% with PostgreSQL materialized views and query
-                        optimization, taking average request time from 600 ms to under 250 ms.
-                    </li>
-                    <li>
-                        Wrote PL/pgSQL stored procedures and triggers for audit logging and data consistency, and
-                        automated real time student score processing with a Python and SQLAlchemy background job.
-                    </li>
-                    <li>
-                        Designed a secure Python code execution server in Go, with Redis as the message broker
-                        for asynchronous task execution.
-                    </li>
-                </ul>
-            </article>
-
-            <article class="card job">
-                <div class="job-top">
-                    <h3>Intern</h3>
-                    <p class="date">Jan 2023 &ndash; Jul 2023</p>
-                </div>
-                <p class="company">Belzabar Softwares Pvt Ltd, New Delhi</p>
-                <ul>
-                    <li>Developed an OCR pipeline with Azure OCR that turns handwritten forms into digital records.</li>
-                    <li>Built a clean up step that fixes common reading errors and improved text detection accuracy.</li>
-                </ul>
-            </article>
         </section>
 
         <!-- ========== SKILLS ========== -->

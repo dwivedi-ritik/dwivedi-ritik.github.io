@@ -6,9 +6,12 @@
     2. a hard shadow with no blur          (--shadow)
     3. a comic font for the headings       (Bangers)
 
-  Fonts: the body text uses the font already on the visitor's device, so
-  there is nothing to download. Only the comic heading font is a file
-  (fonts/bangers.woff2, about 17 KB, SIL Open Font License).
+  Fonts: two small files that live in the fonts folder, so nothing is
+  downloaded from another website.
+    - Bangers        (17 KB) for the big comic headings
+    - Space Grotesk  (22 KB) for everything else. Its round, slightly
+      quirky letters sit well next to Bangers; a plain system font did not.
+  Both are under the SIL Open Font License (see the OFL files).
 
   Change the colors below to re-theme the whole page.
 */
@@ -33,6 +36,14 @@
     font-display: swap;
 }
 
+/* One file covers every weight from light (300) to bold (700) */
+@font-face {
+    font-family: 'Space Grotesk';
+    src: url('./fonts/space-grotesk.woff2') format('woff2');
+    font-weight: 300 700;
+    font-display: swap;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -44,8 +55,8 @@ html {
 }
 
 body {
-    /* system fonts: already installed, so they render instantly */
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    /* the system fonts after it are the fallback while the file loads */
+    font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 17px;
     line-height: 1.6;
     color: var(--ink);

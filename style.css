@@ -483,21 +483,29 @@ footer {
         margin-top: 40px;
     }
 
-    .bubble {
-        order: 1;
-        /* leave room for the burst (112px) and the gap (12px); the name wraps if it has to */
-        max-width: calc(100% - 124px);
-        padding: 12px 18px;
+    .hero {
+        /* burst size: about a quarter of the screen, never under 80px or over 112px */
+        --burst-size: clamp(80px, 26vw, 112px);
     }
 
+    .bubble {
+        order: 1;
+        padding: 10px 16px;
+        /* leave room for the burst and the 12px gap */
+        max-width: calc(100% - var(--burst-size) - 12px);
+    }
+
+    /* The name shrinks with the screen so it always fits on one line,
+       which keeps the bubble tight around it (no empty white space). */
     h1 {
-        font-size: 30px;
+        font-size: clamp(15px, calc(8.6vw - 12px), 30px);
+        white-space: nowrap;
     }
 
     .hero .burst {
         order: 2;
         position: static;
-        width: 112px;
+        width: var(--burst-size);
         /* the burst must not shrink when the row is tight */
         flex-shrink: 0;
     }
